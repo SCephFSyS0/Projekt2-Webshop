@@ -3,3 +3,36 @@
     padding: 0px;
     font-family: "Lato", "sans-serif";
 }
+
+body {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 10vh 10vh 70vh 10vh;
+}
+
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+aside {
+    flex-direction: column;
+    align-items: center;
+}
+
+footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+

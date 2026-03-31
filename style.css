@@ -10,13 +10,46 @@ body {
     grid-template-rows: 10vh 10vh 70vh 10vh;
 }
 
+/*Header*/
 header {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
+    background-color: aliceblue;
 }
 
+#logo {
+    height: 80%;
+    width: auto;
+    margin-left: 20px;
+}
+
+#meny {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    list-style: none;
+}
+
+#meny > li {
+    margin: 0px 10px 0px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    }
+
+#inlogg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px;
+    border-radius: 15px;
+    background-color: rgb(77, 190, 231);
+    font-weight: bold;
+    margin-right: 20px;
+}
+
+/*Nav*/
 nav {
     display: flex;
     flex-direction: row;

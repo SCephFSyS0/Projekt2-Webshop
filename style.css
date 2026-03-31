@@ -53,8 +53,49 @@ header {
 nav {
     display: flex;
     flex-direction: row;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
+    background-color: aliceblue;
+    border-top: 1px solid rgb(93, 139, 179)
+}
+
+#sökfält {
+    justify-content: center;
+    align-items: center;
+    height: 40px;
+    width: 50%;
+    display: flex;
+    border: 1px solid black;
+    border-radius: 30px;
+}
+
+#förstoringsglass {
+    margin: 0px 10px 0px;
+}
+
+#sökfält > input {
+    width: 90%;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    background-color: aliceblue;
+}
+
+#varukorg {
+    margin-left: 50px;
+}
+
+#varukorg > button {
+    width: 80px;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px;
+    border-radius: 15px;
+    background-color: rgb(77, 190, 231);
+    font-weight: bold;
+    margin-right: 20px;
 }
 
 aside {

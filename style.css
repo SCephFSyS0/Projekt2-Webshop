@@ -14,7 +14,7 @@ body {
 header {
     display: flex;
     flex-direction: row;
-    justify-content: space-between;
+    justify-content: space-around;
     align-items: center;
     background-color: aliceblue;
 }
@@ -22,7 +22,6 @@ header {
 #logo {
     height: 80%;
     width: auto;
-    margin-left: 20px;
 }
 
 #meny {
@@ -46,24 +45,41 @@ header {
     border-radius: 15px;
     background-color: rgb(77, 190, 231);
     font-weight: bold;
-    margin-right: 20px;
 }
 
 /*Nav*/
 nav {
     display: flex;
     flex-direction: row;
-    justify-content: center;
+    justify-content: space-around;
     align-items: center;
     background-color: aliceblue;
-    border-top: 1px solid rgb(93, 139, 179)
+    border-top: 1px solid rgb(77, 190, 231)
+}
+
+#kategorier {
+
+}
+
+.kategorierTom {
+    border: none;
+    border-radius: 10px;
+    padding: 5px 5px 2px;
+    background-color: transparent;
+}
+
+.kategorierFull {
+    border: none;
+    border-radius: 10px;
+    padding: 5px 5px 2px;
+    background-color: rgb(77, 190, 231);
 }
 
 #sökfält {
-    justify-content: center;
+    justify-content: flex-start;
     align-items: center;
     height: 40px;
-    width: 50%;
+    width: 40%;
     display: flex;
     border: 1px solid black;
     border-radius: 30px;
@@ -74,7 +90,7 @@ nav {
 }
 
 #sökfält > input {
-    width: 90%;
+    width: 70%;
     border: none;
     outline: none;
     font-size: 1rem;
@@ -82,20 +98,25 @@ nav {
 }
 
 #varukorg {
-    margin-left: 50px;
+    margin-left: s0px;
 }
 
 #varukorg > button {
-    width: 80px;
+    min-width: 80px;
+    max-width: 135px;
     border: none;
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 12px;
+    gap: 5px;
+    padding: 12px 10px;
     border-radius: 15px;
     background-color: rgb(77, 190, 231);
     font-weight: bold;
-    margin-right: 20px;
+}
+
+main {
+    border-top: 1px solid rgb(77, 190, 231);
 }
 
 aside {
@@ -108,5 +129,7 @@ footer {
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
+    border-top: 1px solid rgb(77, 190, 231);
+    background-color: aliceblue;
 }
 

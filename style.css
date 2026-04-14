@@ -14,14 +14,20 @@ body {
 header {
     display: flex;
     flex-direction: row;
-    justify-content: space-around;
+    justify-content: space-between;
     align-items: center;
     background-color: aliceblue;
 }
 
+#headerLeft {margin-left: 50px;}
+#headerMiddle {margin: 0px;}
+#headerRight {margin-right: 50px;}
+
+
+
 #logo {
-    height: 80%;
-    width: auto;
+    height: 75px;
+    width: 75px
 }
 
 #meny {
@@ -29,6 +35,7 @@ header {
     flex-direction: row;
     justify-content: space-between;
     list-style: none;
+    width: 500px;
 }
 
 #meny > li {
@@ -51,10 +58,22 @@ header {
 nav {
     display: flex;
     flex-direction: row;
-    justify-content: space-around;
+    justify-content: space-between;
     align-items: center;
     background-color: aliceblue;
     border-top: 1px solid rgb(77, 190, 231)
+}
+
+#navLeft {margin-left: 50px;}
+#navMiddle {margin: 0px;}
+#navRight {margin-right: 0px;}
+
+.navItems {
+    text-decoration: none;
+}
+
+.navItems:visited {
+    color: black;
 }
 
 #kategorier {
@@ -66,6 +85,8 @@ nav {
     border-radius: 10px;
     padding: 5px 5px 2px;
     background-color: transparent;
+    margin-left: 20px;
+    margin-right: 20px;
 }
 
 .kategorierFull {
@@ -73,13 +94,14 @@ nav {
     border-radius: 10px;
     padding: 5px 5px 2px;
     background-color: rgb(77, 190, 231);
+    margin-left: 20px;
 }
 
 #sökfält {
     justify-content: flex-start;
     align-items: center;
     height: 40px;
-    width: 40%;
+    width: 500px;
     display: flex;
     border: 1px solid black;
     border-radius: 30px;
@@ -97,9 +119,7 @@ nav {
     background-color: aliceblue;
 }
 
-#varukorg {
-    margin-left: s0px;
-}
+#varukorg {}
 
 #varukorg > button {
     min-width: 80px;
@@ -110,6 +130,7 @@ nav {
     align-items: center;
     gap: 5px;
     padding: 12px 10px;
+    margin-right: 40px;
     border-radius: 15px;
     background-color: rgb(77, 190, 231);
     font-weight: bold;
@@ -124,12 +145,18 @@ aside {
     align-items: center;
 }
 
+/*Sociala medier*/
 footer {
     display: flex;
     flex-direction: row;
-    justify-content: space-between;
+    justify-content: space-around;
     align-items: center;
     border-top: 1px solid rgb(77, 190, 231);
     background-color: aliceblue;
 }
 
+#socialaMedier {
+    width: 150px;
+    display: flex;
+    justify-content: space-evenly;
+}

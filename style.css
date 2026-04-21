@@ -7,7 +7,7 @@
 body {
     display: grid;
     grid-template-columns: 1fr;
-    grid-template-rows: 10vh 10vh 70vh 10vh;
+    grid-template-rows: 10vh 10vh auto 10vh;
 }
 
 /*Header*/
@@ -52,6 +52,8 @@ header {
     border-radius: 15px;
     background-color: rgb(77, 190, 231);
     font-weight: bold;
+    text-decoration: none;
+    color: black;
 }
 
 /*Nav*/
@@ -61,7 +63,9 @@ nav {
     justify-content: space-between;
     align-items: center;
     background-color: aliceblue;
-    border-top: 1px solid rgb(77, 190, 231)
+    border-top: 1px solid rgb(77, 190, 231);
+    position: sticky;
+    top: 0;
 }
 
 #navLeft {margin-left: 50px;}
@@ -112,7 +116,7 @@ nav {
 }
 
 #sökfält > input {
-    width: 70%;
+    width: 90%;
     border: none;
     outline: none;
     font-size: 1rem;
@@ -138,7 +142,29 @@ nav {
 
 main {
     border-top: 1px solid rgb(77, 190, 231);
+    background-color: azure;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: auto;
+    gap: 30px 10px;
+    padding: 20px;
 }
+
+.vara {
+    width: 250px;
+    height: 300px;
+    background-color: white;
+    border-radius: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding:15px;
+    img {
+        width: 128px;
+        height: 128px;
+    }
+}
+
 
 aside {
     flex-direction: column;

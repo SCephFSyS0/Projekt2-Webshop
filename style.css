@@ -26,8 +26,8 @@ header {
 
 
 #logo {
-    height: 70px;
-    width: 70px
+    height: 50px;
+    width: 50px
 }
 
 #meny {
@@ -68,7 +68,7 @@ nav {
     top: 0;
 }
 
-#navLeft {margin-left: 50px;}
+#navLeft {margin-left: 30px;}
 #navMiddle {margin: 0px;}
 #navRight {margin-right: 5px;}
 
@@ -144,14 +144,14 @@ main {
     border-top: 1px solid rgb(77, 190, 231);
     background-color: rgb(238, 241, 245);
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     grid-template-rows: auto;
     gap: 20px 20px;
     padding: 20px;
 }
 
 .vara {
-    width: 250px;
+    width: 220px;
     height: 300px;
     background-color: white;
     border-radius: 40px;
@@ -162,6 +162,7 @@ main {
     gap: 15px;
     font-weight: bold;
     font-size: 1.2rem;
+    text-align: center;
     img {
         width: 150px;
         height: 150px;

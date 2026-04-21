@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Webbshop</title>
+    <title>Glasskiosk</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
@@ -48,8 +48,43 @@
         <div id="navRight">
         <div id="varukorg">
             <button>
-                <svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" class="WcbqgG_Icon">
-                    <path fill-rule="evenodd" clip-rule="evenodd" d="M3.79338 2.79289C4.18391 2.40237 4.81707 2.40237 5.2076 2.79289L9.4147 6.99997H20.7197C22.0208 6.99997 22.9756 8.22275 22.66 9.48505L20.16 19.485C19.9374 20.3754 19.1374 21 18.2197 21H5.78126C4.86352 21 4.06356 20.3754 3.84097 19.485L1.34097 9.48504C1.0254 8.22275 1.98012 6.99997 3.28126 6.99997H6.58626L3.79339 4.20711C3.40286 3.81658 3.40286 3.18342 3.79338 2.79289ZM8.58627 8.99997H3.28126L5.78126 19H18.2197L20.7197 8.99997H11.4147L12.7076 10.2929C13.0981 10.6834 13.0981 11.3166 12.7076 11.7071C12.3171 12.0976 11.6839 12.0976 11.2934 11.7071L8.58627 8.99997ZM8.00048 14C8.55277 14 9.00048 14.4477 9.00048 15V17C9.00048 17.5523 8.55277 18 8.00048 18C7.4482 18 7.00048 17.5523 7.00048 17V15C7.00048 14.4477 7.4482 14 8.00048 14ZM12.0005 14C12.5528 14 13.0005 14.4477 13.0005 15V17C13.0005 17.5523 12.5528 18 12.0005 18C11.4482 18 11.0005 17.5523 11.0005 17V15C11.0005 14.4477 11.4482 14 12.0005 14ZM16.0005 14C16.5528 14 17.0005 14.4477 17.0005 15V17C17.0005 17.5523 16.5528 18 16.0005 18C15.4482 18 15.0005 17.5523 15.0005 17V15C15.0005 14.4477 15.4482 14 16.0005 14Z"></path>
+                <svg width="40" height="40" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <clipPath id="coneClip">
+                    <path d="M32 60 L18 16 L46 16 Z"/>
+                    </clipPath>
+                </defs>
+                <!-- Cone outline -->
+                <path d="M32 60 L18 16 L46 16 Z"
+                        fill="none"
+                        stroke="black"
+                        stroke-width="2"
+                        stroke-linejoin="round"/>
+
+                <!-- Waffle pattern -->
+                <g clip-path="url(#coneClip)"
+                    stroke="black"
+                    stroke-width="1.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round">
+
+                    <!-- Diagonal lines (↘) -->
+                    <path d="M10 12 L54 56
+                            M10 20 L54 64
+                            M10 28 L54 72
+                            M10 36 L54 80
+                            M10 44 L54 88
+                            M10 4  L54 48" />
+
+                    <!-- Diagonal lines (↙) -->
+                    <path d="M54 12 L10 56
+                            M54 20 L10 64
+                            M54 28 L10 72
+                            M54 36 L10 80
+                            M54 44 L10 88
+                            M54 4  L10 48" />
+
+                </g>
                 </svg>
                 <p>0,00 kr</p>
             </button>
@@ -57,41 +92,270 @@
         </div>
     </nav>
     <main>
-        <div id="vara1" class="vara">
-            <img src="./img/logo_bg.webp" alt="vara1">
-            <p>Vara #1</p>
-            <p>199 kr</p>
-            <p>Det här är vara nummer 1</p>
-        </div>
-        <div id="vara2" class="vara">
-            <img src="./img/logo_bg.webp" alt="vara2">
-            <p>Vara #2</p>
-            <p>199 kr</p>
-            <p>Det här är vara nummer 1</p>
-        </div>
-        <div id="vara3" class="vara">
-            <img src="./img/logo_bg.webp" alt="vara3">
-            <p>Vara #3</p>
-            <p>199 kr</p>
-            <p>Det här är vara nummer 1</p>
-        </div>
-        <div id="vara4" class="vara">
-            <img src="./img/logo_bg.webp" alt="vara4">
-            <p>Vara #4</p>
-            <p>199 kr</p>
-            <p>Det här är vara nummer 1</p>
-        </div>
-        <div id="vara5" class="vara">
-            <img src="./img/logo_bg.webp" alt="vara5">
-            <p>Vara #5</p>
-            <p>199 kr</p>
-            <p>Det här är vara nummer 1</p>
-        </div>
-        <div id="vara6" class="vara">
-            <img src="./img/logo_bg.webp" alt="vara6">
-            <p>Vara #6</p>
-            <p>199 kr</p>
-            <p>Det här är vara nummer 1</p>
+        <article id="pistage" class="vara">
+            <img src="./img/glass-pistage.webp" alt="Pistageglass">
+            <h3>Pistage</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-caffe-doro" class="vara">
+            <img src="./img/glass-caffe-doro.webp" alt="glass-caffe-doro">
+            <h3>Caffe Doro</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-caribbean-chocolate" class="vara">
+            <img src="./img/glass-caribbean-chocolate.webp" alt="glass-caribbean-chocolate">
+            <h3>Caribbean Chocolate</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-cassata" class="vara">
+            <img src="./img/glass-cassata.webp" alt="glass-cassata">
+            <h3>Cassata</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-dark-chocolate" class="vara">
+            <img src="./img/glass-dark-chocolate.webp" alt="glass-dark-chocolate">
+            <h3>Dark Chocolate</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-korsbar-stracciatella" class="vara">
+            <img src="./img/glass-korsbar-stracciatella.webp" alt="glass-korsbar-stracciatella">
+            <h3>Körsbärs Stracciatella</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-madagaskar-vanilj" class="vara">
+            <img src="./img/glass-madagaskar-vanilj.webp" alt="glass-madagaskar-vanilj">
+            <h3>Madagaskar Vanilj</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-marrakech" class="vara">
+            <img src="./img/glass-marrakech.webp" alt="glass-marrakech">
+            <h3>Marakech</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-marsipan" class="vara">
+            <img src="./img/glass-marsipan.webp" alt="glass-marsipan">
+            <h3>Marsipan</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-rostad-pistage" class="vara">
+            <img src="./img/glass-rostad-pistage.webp" alt="glass-rostad-pistage">
+            <h3>Rostad Pistage</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-saffran" class="vara">
+            <img src="./img/glass-saffran.webp" alt="glass-saffran">
+            <h3>Saffran</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-saffrancasata" class="vara">
+            <img src="./img/glass-saffranscassata.webp" alt="glass-saffrancassata">
+            <h3>Saffran Cassata</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-sparris" class="vara">
+            <img src="./img/glass-sparris.webp" alt="glass-sparris">
+            <h3>Sparris</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-stracciatella" class="vara">
+            <img src="./img/glass-stracciatella.webp" alt="glass-stracciatella">
+            <h3>Stracciatella</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-teheran" class="vara">
+            <img src="./img/glass-teheran.webp" alt="glass-teheran">
+            <h3>Teheran</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-tiramisu" class="vara">
+            <img src="./img/glass-tiramisu.webp" alt="glass-tiramisu">
+            <h3>Tiramisu</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-vit-choklad-knack" class="vara">
+            <img src="./img/glass-vit-choklad-knack.webp" alt="glass-vit-choklad-knack">
+            <h3>Vit chokladknäck</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-zabaione" class="vara">
+            <img src="./img/glass-zabaione.webp" alt="glass-zabaione">
+            <h3>Zabaione</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-kokosnot" class="vara">
+            <img src="./img/glass-kokosnot.webp" alt="glass-kokosnot">
+            <h3>Koksnöt</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-blabar" class="vara">
+            <img src="./img/glass-blabar.webp" alt="glass-blabar">
+            <h3>Blåbär</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-choklad" class="vara">
+            <img src="./img/glass-choklad.webp" alt="glass-choklad">
+            <h3>Choklad</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-danish-applepie" class="vara">
+            <img src="./img/glass-danish-applepie.webp" alt="glass-danish-applepie">
+            <h3>Danish Applepie</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-hasselnot" class="vara">
+            <img src="./img/glass-hasselnot.webp" alt="glass-hasselnot">
+            <h3>Hasselnöt</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-jordgubb" class="vara">
+            <img src="./img/glass-jordgubb.webp" alt="glass-jordgubb">
+            <h3>Jordgubb</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-kanel" class="vara">
+            <img src="./img/glass-kanel.webp" alt="glass-kanel">
+            <h3>Kanel</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-valnot" class="vara">
+            <img src="./img/glass-valnot.webp" alt="glass-valnot">
+            <h3>Valnöt</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-lakrits" class="vara">
+            <img src="./img/glass-lakrits.webp" alt="glass-lakrits">
+            <h3>Lakrits</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-mintchoklad" class="vara">
+            <img src="./img/glass-mintchoklad.webp" alt="glass-mintchoklad">
+            <h3>Mintchoklad</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-salty-caramel" class="vara">
+            <img src="./img/glass-salty-caramel.webp" alt="glass-salty-caramel">
+            <h3>Salty Caramel</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-pepparkaka" class="vara">
+            <img src="./img/glass-pepparkaka.webp" alt="glass-pepparkaka">
+            <h3>Pepparkaka</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-polka" class="vara">
+            <img src="./img/glass-polka.webp" alt="glass-polka">
+            <h3>Polka</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-romrussin" class="vara">
+            <img src="./img/glass-romrussin.webp" alt="glass-romrussin">
+            <h3>Romrussin</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-toulouse" class="vara">
+            <img src="./img/glass-toulouse.webp" alt="glass-toulouse">
+            <h3>Toulouse</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-ananas-mynta" class="vara">
+            <img src="./img/glass-ananas-mynta.webp" alt="glass-ananas-mynta">
+            <h3>Annans & Mynta sorbet</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-melon" class="vara">
+            <img src="./img/glass-melon.webp" alt="glass-melon">
+            <h3>Melon sorbet</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-champagne" class="vara">
+            <img src="./img/glass-champagne.webp" alt="glass-champagne">
+            <h3>Champagne sorbet</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-citron" class="vara">
+            <img src="./img/glass-citron.webp" alt="glass-citron">
+            <h3>Citron sorbet</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-hallon" class="vara">
+            <img src="./img/glass-hallon.webp" alt="glass-hallon">
+            <h3>Hallon sorbet</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-ingefara-citron" class="vara">
+            <img src="./img/glass-ingefara-citron.webp" alt="glass-ingefara-citron">
+            <h3>Ingefärs & Citron sorbet</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-jordgubb-sorbet" class="vara">
+            <img src="./img/glass-jordgubb-sorbet.webp" alt="glass-jordgubb-sorbet">
+            <h3>Jordgubbs sorbet</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-mango" class="vara">
+            <img src="./img/glass-mango.webp" alt="glass-mango">
+            <h3>Mango sorbet</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-mojito" class="vara">
+            <img src="./img/glass-mojito.webp" alt="glass-mojito">
+            <h3>Mojito sorbet</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-passion" class="vara">
+            <img src="./img/glass-passion.webp" alt="glass-passion">
+            <h3>Passion sorbet</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
+        <article id="glass-svart-vinbar" class="vara">
+            <img src="./img/glass-svart-vinbar.webp" alt="glass-svart-vinbar">
+            <h3>Svartvinbär sorbet</h3>
+            <h4>19,99 kr/kula</h4>
+            <button class="addToCart">Lägg till i varukorg</button>
+        </article>
         </div>
     </main>
     <footer>

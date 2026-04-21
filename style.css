@@ -21,13 +21,13 @@ header {
 
 #headerLeft {margin-left: 50px;}
 #headerMiddle {margin: 0px;}
-#headerRight {margin-right: 50px;}
+#headerRight {margin-right: 60px;}
 
 
 
 #logo {
-    height: 75px;
-    width: 75px
+    height: 70px;
+    width: 70px
 }
 
 #meny {
@@ -70,7 +70,7 @@ nav {
 
 #navLeft {margin-left: 50px;}
 #navMiddle {margin: 0px;}
-#navRight {margin-right: 0px;}
+#navRight {margin-right: 5px;}
 
 .navItems {
     text-decoration: none;
@@ -132,21 +132,21 @@ nav {
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 5px;
-    padding: 12px 10px;
+    padding: 5px 10px 5px 2px;
     margin-right: 40px;
     border-radius: 15px;
     background-color: rgb(77, 190, 231);
     font-weight: bold;
+    font-size: 0.9rem;
 }
 
 main {
     border-top: 1px solid rgb(77, 190, 231);
-    background-color: azure;
+    background-color: rgb(238, 241, 245);
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     grid-template-rows: auto;
-    gap: 30px 10px;
+    gap: 20px 20px;
     padding: 20px;
 }
 
@@ -158,11 +158,24 @@ main {
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding:15px;
+    padding: 15px;
+    gap: 15px;
+    font-weight: bold;
+    font-size: 1.2rem;
     img {
-        width: 128px;
-        height: 128px;
+        width: 150px;
+        height: 150px;
     }
+}
+
+.addToCart {
+    width: 200px;
+    height: 50px;
+    background-color: rgb(77, 190, 231);
+    border: none;
+    border-radius: 15px;
+    font-weight: bold;
+    font-size: 1.1rem;
 }
 
 
@@ -171,7 +184,7 @@ aside {
     align-items: center;
 }
 
-/*Sociala medier*/
+/*Footer*/
 footer {
     display: flex;
     flex-direction: row;

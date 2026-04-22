@@ -7,8 +7,9 @@
 body {
     display: grid;
     grid-template-columns: 1fr;
-    grid-template-rows: 10vh 10vh auto 10vh;
+    grid-template-rows: 10vh 10vh auto 30vh;
 }
+
 
 /*Header*/
 header {
@@ -56,6 +57,7 @@ header {
     color: black;
 }
 
+
 /*Nav*/
 nav {
     display: flex;
@@ -68,7 +70,7 @@ nav {
     top: 0;
 }
 
-#navLeft {margin-left: 30px;}
+#navLeft {margin-left: 35px;}
 #navMiddle {margin: 0px;}
 #navRight {margin-right: 5px;}
 
@@ -119,7 +121,7 @@ nav {
     width: 90%;
     border: none;
     outline: none;
-    font-size: 1rem;
+    font-size: 1.1em;
     background-color: aliceblue;
 }
 
@@ -140,9 +142,11 @@ nav {
     font-size: 0.9rem;
 }
 
+/*Main*/
 main {
     border-top: 1px solid rgb(77, 190, 231);
     background-color: rgb(238, 241, 245);
+    background-image: url(./img/new_snowflake_no-bg.webp);
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     grid-template-rows: auto;
@@ -179,24 +183,85 @@ main {
     font-size: 1.1rem;
 }
 
-
+/*Aside*/
 aside {
     flex-direction: column;
     align-items: center;
 }
 
+
 /*Footer*/
 footer {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-around;
-    align-items: center;
+    display: grid;
+    grid-template-columns: 2fr 2fr 2fr 2fr 1fr;
+    grid-template-rows: 80% 20%;
     border-top: 1px solid rgb(77, 190, 231);
     background-color: aliceblue;
 }
 
-#socialaMedier {
-    width: 150px;
+/*Om oss*/
+#omOss {
+    grid-area: 1 / 2 / 2 / 3;
     display: flex;
-    justify-content: space-evenly;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+    p {font-weight: bold;}
+}
+
+#omOssLista {
+    list-style-type: none;
+    li {color: black;}
+    a {text-decoration: none;}
+}
+
+/*Kund hos oss*/
+#kundHosOss {
+    grid-area: 1 / 3 / 2 / 4;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+    p {font-weight: bold;}
+}
+
+#kundHosOssLista {
+    list-style-type: none;
+    li {color: black;}
+    a {text-decoration: none;}
+}
+
+/*Sociala medier*/
+#socialaMedier {
+    grid-area: 1 / 4 / 2 / 5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    display: flex;
+}
+
+#medierHeader {
+    text-align: left;
+    margin-left: 15px;
+    font-weight: bold;
+}
+
+#medierContainer {
+    display: flex;
+    justify-content: flex-start;
+    gap: 10px;
+    margin-left: 15px;
+}
+
+
+#bottomFooter {
+    grid-area: 2 / 1 / 3 / 6;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
 }

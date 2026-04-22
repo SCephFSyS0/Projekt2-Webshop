@@ -194,7 +194,6 @@ aside {
 footer {
     display: grid;
     grid-template-columns: 2fr 2fr 2fr 2fr 1fr;
-    grid-template-rows: 80% 20%;
     border-top: 1px solid rgb(77, 190, 231);
     background-color: aliceblue;
 }
@@ -258,10 +257,10 @@ footer {
     margin-left: 15px;
 }
 
-
 #bottomFooter {
     grid-area: 2 / 1 / 3 / 6;
     display: flex;
     justify-content: center;
+    align-items: start;
     gap: 15px;
 }
